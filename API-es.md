@@ -5,7 +5,7 @@ Todos los Objetos exponen un metodo `result()` que produce la consulta SQL como 
 
 * [pqb.Select]
 * [pqb.Delete] @todo
-* [pqb.Create] @todo
+* [pqb.Create] 
 * [pqb.Update] @todo
 
 
